@@ -24,4 +24,4 @@ A Flutter-based dice app that generates random numbers and updates dice images o
 ![secondScreen](sceondscreen.png)
 
 @videoRoll
-![RoolScreen](main.dart - dice - Visual Studio Code 2026-04-24 21-23-24.mp4)
+![RoolScreen](diceroll.mp4)
